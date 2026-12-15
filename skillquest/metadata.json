@@ -1,0 +1,6 @@
+{
+  "name": "SkillQuest",
+  "description": "A non-monetary RPG skill-exchange guild where university students trade abilities, form quest loops, and level up together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
